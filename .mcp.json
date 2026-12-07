@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "winston-ai": {
+      "type": "http",
+      "url": "https://api.gowinston.ai/mcp/v1"
+    }
+  }
+}
